@@ -1,6 +1,7 @@
 ## Prelude: Setting up
-- [ ] Re-size sprites
+- [ ] Revising size and proportions
 - [ ] Sprite: Alice
+- [ ] Walking Animation
 
 ## Milestone 1: Obstacles
 - [ ] Sprite: Environment of grass floor, wall
