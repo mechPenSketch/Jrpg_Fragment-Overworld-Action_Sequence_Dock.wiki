@@ -1,10 +1,10 @@
 ## Prelude: Setting up
-- [ ] Revising size and proportions
-- [ ] Sprite: Alice
+- [X] Revising size and proportions
+- [X] Sprite: Alice
 - [ ] Walking Animation
 
 ## Milestone 1: Obstacles
-- [ ] Sprite: Environment of grass floor, wall
+- [X] Sprite: Environment of grass floor, wall
 - [ ] Certain map tiles can block
 
 ## Milestone 2: Events
