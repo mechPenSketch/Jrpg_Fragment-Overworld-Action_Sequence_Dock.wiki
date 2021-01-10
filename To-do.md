@@ -8,10 +8,15 @@
 - [X] Certain map tiles can block
 
 ## Milestone 2: Events
+- [X] Action Sequence Plugin Interface
 - [ ] Sprite: Signpost
 - [ ] Sprite: Bob
 - [ ] Whether it can block
+- [ ] Action Sequence Component: Label
+- [ ] Action Sequence Component: Jump
 - [ ] Trigger conditions
 - [ ] Dialogs
+- [ ] Action Sequence Component: Choices
 
 ## Milestone 3: Warping to another Map
+- [ ] Action Sequence Component: Warp
