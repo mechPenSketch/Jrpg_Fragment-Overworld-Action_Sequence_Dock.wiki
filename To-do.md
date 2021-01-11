@@ -19,7 +19,7 @@
 - [ ] Action Sequence Component: Choices
 
 ### Minor Changes/Fixes
-- [ ] New Event Icon when TileMap Option is Opened.
+- [X] "Add Event" Icon placement when TileMap Option is Opened.
 
 ## Milestone 3: Warping to another Map
 - [ ] Action Sequence Component: Warp
