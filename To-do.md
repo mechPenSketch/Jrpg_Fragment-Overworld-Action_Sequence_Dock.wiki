@@ -9,8 +9,8 @@
 
 ## Milestone 2: Events
 - [X] Action Sequence Plugin Interface
-- [ ] Sprite: Signpost
-- [ ] Sprite: Bob
+- [X] Sprite: Signpost
+- [X] Sprite: Bob
 - [ ] Whether it can block
 - [ ] Action Sequence Component: Label
 - [ ] Action Sequence Component: Jump
