@@ -11,9 +11,9 @@
 - [X] Action Sequence Plugin Interface
 - [X] Sprite: Signpost
 - [X] Sprite: Bob
-- [ ] Whether it can block
-- [ ] Action Sequence Component: Label
-- [ ] Action Sequence Component: Jump
+- [X] Whether it can block
+- [X] Action Sequence Component: Label
+- [X] Action Sequence Component: Jump
 - [ ] Trigger conditions
 - [ ] Dialogs
 - [ ] Action Sequence Component: Choices
