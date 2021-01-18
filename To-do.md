@@ -18,6 +18,9 @@
 - [ ] Dialogs
 - [ ] Action Sequence Component: Choices
 
+### Bugs
+- [ ] Event Pieces may move (Right, Down) after some time.
+
 ### Minor Changes/Fixes
 - [X] "Add Event" Icon placement when TileMap Option is Opened.
 
