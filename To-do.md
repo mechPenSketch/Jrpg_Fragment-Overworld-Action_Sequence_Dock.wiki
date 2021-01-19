@@ -20,6 +20,9 @@
 
 ### Bugs
 - [ ] Event Pieces may move (Right, Down) after some time.
+  * That time is when a script is saved.
+  * Observation, the events' grid_x and grid_y are default rather than the 32 I used for this case.
+  - [ ] Instances of Events should have grid_x and grid_y up to date.
 
 ### Minor Changes/Fixes
 - [X] "Add Event" Icon placement when TileMap Option is Opened.
