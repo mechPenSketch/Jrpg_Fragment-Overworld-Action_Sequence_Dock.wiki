@@ -15,7 +15,7 @@
 - [X] Action Sequence Component: Label
 - [X] Action Sequence Component: Jump
 - [ ] Trigger conditions
-- [ ] Dialogs
+- [X] Dialogs
 - [ ] Action Sequence Component: Choices
 
 ### Bugs
@@ -24,9 +24,8 @@
   * Observation, the events' grid_x and grid_y are default rather than the 32 I used for this case.
     * Observation 2, they were reset to default from 32.
   - [ ] Instances of Events should have grid_x and grid_y up to date.
-
-### Minor Changes/Fixes
-- [X] "Add Event" Icon placement when TileMap Option is Opened.
+- [ ] When arrow key is pressed while dialog is still open, the player will face the targetted direction
+  * Possible explanation, nodes can still receive signals when paused.
 
 ## Milestone 3: Warping to another Map
 - [ ] Action Sequence Component: Warp
