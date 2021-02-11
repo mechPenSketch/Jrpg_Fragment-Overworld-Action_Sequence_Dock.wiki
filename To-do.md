@@ -24,6 +24,7 @@
   * Observation, the events' grid_x and grid_y are default rather than the 32 I used for this case.
     * Observation 2, they were reset to default from 32.
   - [ ] Instances of Events should have grid_x and grid_y up to date.
+    * Observation 3: Grid map is unaffected. It could be because it is not an inherited instance unlike the other Events.
 - [ ] When arrow key is pressed while dialog is still open, the player will face the targetted direction
   * Possible explanation, nodes can still receive signals when paused.
 
