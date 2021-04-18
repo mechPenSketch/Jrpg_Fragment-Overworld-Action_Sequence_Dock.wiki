@@ -1,0 +1,1 @@
+In the toolbar of 2D workspace, there are addition buttons.
